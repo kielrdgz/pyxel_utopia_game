@@ -25,7 +25,7 @@ class GameView:
         pyxel.rectb(6, 6, self.width - 12, self.height - 12, 5)
         pyxel.rectb(10, 10, self.width - 20, self.height - 20, 1)
 
-        pyxel.text(80, 45, "C A P I T O L O P I S", 8)
+        pyxel.text(80, 45, "C A P I T O P O L I S", 8)
         pyxel.text(88, 57, "The Road to Reform", 7)
 
         desc = (
